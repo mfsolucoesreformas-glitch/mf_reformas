@@ -1,0 +1,669 @@
+/* =========================================
+   1. VARIÁVEIS E RESET (Paleta do Logotipo)
+   ========================================= */
+:root {
+    --bg: #ffffff;
+    --bg-light: #f4f6f9;
+    /* Cinza/prata claro inspirado no "MF" */
+    --bg-dark: #071a3d;
+    /* Azul marinho do telhado e "REFORMAS" */
+    --bg-footer: #041026;
+
+    --text: #0f172a;
+    --text-muted: #556275;
+
+    --primary: #0066cc;
+    /* Azul vibrante do macacão e ícones */
+    --primary-dark: #004c99;
+    --accent: #ffc107;
+    /* Amarelo ouro da placa "REFORMAS" */
+    --accent-orange: #ff8c00;
+    /* Laranja do contorno circular */
+
+    --whatsapp: #16a34a;
+    --whatsapp-dark: #15803d;
+
+    --radius: 12px;
+    --shadow-sm: 0 4px 12px rgba(7, 26, 61, 0.06);
+    --shadow: 0 10px 25px rgba(7, 26, 61, 0.10);
+    --transition: 0.2s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: min(1140px, 92%);
+    margin: 0 auto;
+}
+
+/* =========================================
+   2. CABEÇALHO
+   ========================================= */
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 3px solid var(--accent);
+    box-shadow: 0 2px 10px rgba(7, 26, 61, 0.05);
+}
+
+.header-content {
+    height: 74px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.logo img {
+    height: 54px;
+    max-width: 240px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--bg-dark);
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color var(--transition);
+}
+
+.nav a:hover {
+    color: var(--primary);
+}
+
+.btn-nav {
+    background: var(--bg-dark);
+    color: #fff !important;
+    padding: 9px 18px;
+    border-radius: 8px;
+    border-bottom: 3px solid var(--accent);
+    transition: transform var(--transition), background var(--transition);
+}
+
+.btn-nav:hover {
+    background: var(--primary);
+    transform: translateY(-1px);
+}
+
+/* =========================================
+   3. BOTÕES
+   ========================================= */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform var(--transition), background var(--transition);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-whatsapp {
+    background: var(--whatsapp);
+    color: #fff;
+}
+
+.btn-whatsapp:hover {
+    background: var(--whatsapp-dark);
+}
+
+.btn-secondary {
+    background: #e6f0fa;
+    color: var(--bg-dark);
+    border: 1px solid #cbdcf0;
+}
+
+.btn-secondary:hover {
+    background: #d4e6f8;
+}
+
+.btn-lg {
+    padding: 15px 28px;
+    font-size: 1rem;
+}
+
+/* =========================================
+   4. HERO (Seção Principal)
+   ========================================= */
+.hero {
+    padding: 64px 0;
+    background: linear-gradient(180deg, #ffffff 0%, var(--bg-light) 100%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.badge {
+    display: inline-block;
+    background: #fff8e1;
+    color: var(--bg-dark);
+    font-size: 0.85rem;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+    border-left: 4px solid var(--accent-orange);
+    box-shadow: var(--shadow-sm);
+}
+
+.hero h1 {
+    font-size: clamp(2rem, 3.8vw, 3rem);
+    line-height: 1.12;
+    margin-bottom: 16px;
+    font-weight: 800;
+    color: var(--bg-dark);
+    text-transform: uppercase;
+}
+
+.hero p {
+    color: var(--text-muted);
+    font-size: 1.08rem;
+    margin-bottom: 28px;
+    max-width: 520px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-image img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    background: #fff;
+    padding: 12px;
+    border: 2px solid #e2e8f0;
+}
+
+/* =========================================
+   5. SEÇÕES E CABEÇALHOS
+   ========================================= */
+.section {
+    padding: 72px 0;
+}
+
+.bg-light {
+    background: var(--bg-light);
+}
+
+.section-header {
+    text-align: center;
+    max-width: 620px;
+    margin: 0 auto 44px;
+}
+
+.section-header h2 {
+    font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+    color: var(--bg-dark);
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.section-header p {
+    color: var(--text-muted);
+}
+
+/* =========================================
+   6. SERVIÇOS
+   ========================================= */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.service-card {
+    background: #fff;
+    padding: 28px 24px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    border-top: 4px solid var(--accent);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+    border-top-color: var(--accent-orange);
+}
+
+.service-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 10px rgba(0, 102, 204, 0.25);
+}
+
+.service-card h3 {
+    margin-bottom: 8px;
+    font-size: 1.15rem;
+    color: var(--bg-dark);
+}
+
+.service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   7. GALERIA DE TRABALHOS
+   ========================================= */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 22px;
+}
+
+.gallery-item {
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: #fff;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid #e2e8f0;
+    cursor: zoom-in;
+    transition: box-shadow var(--transition);
+}
+
+.gallery-item:hover {
+    box-shadow: var(--shadow);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+.gallery-item figcaption {
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--bg-dark);
+}
+
+/* =========================================
+   8. ORÇAMENTOS (3 Colunas no Desktop)
+   ========================================= */
+.budget-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.budget-item {
+    border-radius: var(--radius);
+    overflow: hidden;
+    background: #fff;
+    box-shadow: var(--shadow);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+
+.budget-image {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    background: #edf2f7;
+    cursor: zoom-in;
+    overflow: hidden;
+}
+
+.budget-image img {
+    width: 100%;
+    height: 460px;
+    object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+.budget-item:hover .budget-image img {
+    transform: scale(1.02);
+}
+
+.budget-item figcaption {
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: var(--bg-dark);
+    border-top: 3px solid var(--accent);
+    text-align: center;
+}
+
+/* =========================================
+   9. SEÇÃO DE CONTATO / PASSO A PASSO
+   ========================================= */
+.quote-layout {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 56px;
+}
+
+.quote-eyebrow {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 0.85rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.quote-copy h2 {
+    color: var(--bg-dark);
+    font-size: clamp(1.9rem, 3vw, 2.5rem);
+    line-height: 1.15;
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+.quote-copy>p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    margin-bottom: 28px;
+}
+
+.quote-steps {
+    display: grid;
+    gap: 18px;
+    list-style: none;
+}
+
+.quote-steps li {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.quote-step-number {
+    display: grid;
+    place-items: center;
+    flex: 0 0 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--bg-dark);
+    color: var(--accent);
+    font-size: 0.88rem;
+    font-weight: 800;
+    border: 2px solid var(--accent);
+}
+
+.quote-steps strong {
+    display: block;
+    color: var(--bg-dark);
+    margin-bottom: 2px;
+}
+
+.quote-steps p {
+    color: var(--text-muted);
+    font-size: 0.93rem;
+}
+
+.quote-card {
+    padding: 36px;
+    border-radius: 16px;
+    background: var(--bg-dark);
+    color: #fff;
+    box-shadow: 0 16px 36px rgba(7, 26, 61, 0.2);
+    border-bottom: 5px solid var(--accent);
+}
+
+.quote-card-label {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 193, 7, 0.15);
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.quote-card h3 {
+    font-size: 1.6rem;
+    line-height: 1.25;
+    margin-bottom: 10px;
+}
+
+.quote-card>p {
+    color: #cbd5e1;
+    margin-bottom: 24px;
+}
+
+.quote-card .btn {
+    width: 100%;
+}
+
+.quote-hours {
+    color: #94a3b8;
+    font-size: 0.86rem;
+    text-align: center;
+    margin: 16px 0 0 !important;
+}
+
+/* =========================================
+   10. RODAPÉ, WHATSAPP FLUTUANTE E LIGHTBOX
+   ========================================= */
+.footer {
+    background: var(--bg-footer);
+    color: #94a3b8;
+    text-align: center;
+    padding: 22px 0;
+    font-size: 0.88rem;
+}
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: var(--whatsapp);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(22, 163, 74, 0.4);
+    z-index: 90;
+    transition: transform var(--transition);
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.08);
+}
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(4, 16, 38, 0.92);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 200;
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: 92vw;
+    max-height: 80vh;
+    border-radius: 8px;
+    object-fit: contain;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox p {
+    color: #fff;
+    margin-top: 14px;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: center;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 18px;
+    right: 24px;
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 2.8rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: color var(--transition);
+}
+
+.lightbox-close:hover {
+    color: var(--accent);
+}
+
+/* =========================================
+   12. BOTÃO VOLTAR AO TOPO
+   ========================================= */
+.back-to-top {
+    position: fixed;
+    right: 27px;
+    bottom: 92px;
+    /* Fica posicionado acima do botão do WhatsApp */
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--bg-dark);
+    color: var(--accent);
+    border: 2px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.35rem;
+    text-decoration: none;
+    box-shadow: var(--shadow);
+    z-index: 89;
+
+    /* Começa invisível e aparece ao rolar a página */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: opacity var(--transition), visibility var(--transition), transform var(--transition), background var(--transition);
+}
+
+.back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+    transform: translateY(-3px);
+}
+
+/* =========================================
+   11. RESPONSIVIDADE (Tablets e Celulares)
+   ========================================= */
+@media (max-width: 992px) {
+    .budget-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .section {
+        padding: 52px 0;
+    }
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-grid,
+    .quote-layout,
+    .budget-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .hero-image img {
+        max-height: 280px;
+    }
+
+    .nav a:not(.btn-nav) {
+        display: none;
+    }
+
+    .budget-image img {
+        height: 420px;
+    }
+
+    .quote-card {
+        padding: 28px 22px;
+    }
+}
